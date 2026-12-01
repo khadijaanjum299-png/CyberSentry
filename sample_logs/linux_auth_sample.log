@@ -1,0 +1,9 @@
+Nov 27 02:14:01 web-prod-01 sshd[4412]: Accepted publickey for deploy from 10.0.8.15 port 51204 ssh2
+Nov 27 02:18:10 web-prod-01 sshd[4501]: Failed password for invalid user admin from 194.26.135.77 port 48120 ssh2
+Nov 27 02:18:14 web-prod-01 sshd[4502]: Failed password for invalid user root from 194.26.135.77 port 48125 ssh2
+Nov 27 02:18:19 web-prod-01 sshd[4503]: Failed password for invalid user postgres from 194.26.135.77 port 48130 ssh2
+Nov 27 02:18:24 web-prod-01 sshd[4504]: Failed password for invalid user ubuntu from 194.26.135.77 port 48136 ssh2
+Nov 27 02:18:29 web-prod-01 sshd[4505]: Failed password for invalid user oracle from 194.26.135.77 port 48142 ssh2
+Nov 27 02:18:35 web-prod-01 sshd[4506]: Failed password for root from 194.26.135.77 port 48149 ssh2
+Nov 27 02:19:02 web-prod-01 sshd[4510]: Accepted password for deploy from 194.26.135.77 port 48201 ssh2
+Nov 27 02:19:45 web-prod-01 sudo:   deploy : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/cat /etc/shadow

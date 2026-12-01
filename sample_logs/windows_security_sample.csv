@@ -1,0 +1,10 @@
+timestamp,event_id,source,host,username,source_ip,logon_type,message
+2026-11-27T09:00:12Z,4624,Microsoft-Windows-Security-Auditing,APP-SRV-01,bob.jones,10.0.5.33,3,An account was successfully logged on.
+2026-11-27T09:05:10Z,4625,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account failed to log on via RDP.
+2026-11-27T09:05:22Z,4625,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account failed to log on via RDP.
+2026-11-27T09:05:34Z,4625,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account failed to log on via RDP.
+2026-11-27T09:05:45Z,4625,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account failed to log on via RDP.
+2026-11-27T09:05:59Z,4625,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account failed to log on via RDP.
+2026-11-27T09:06:30Z,4624,Microsoft-Windows-Security-Auditing,RDP-GW-01,svc_deploy,45.155.205.91,10,An account was successfully logged on via RDP after prior failures.
+2026-11-27T09:08:15Z,4720,Microsoft-Windows-Security-Auditing,RDP-GW-01,temp_admin,45.155.205.91,,A user account was created.
+2026-11-27T09:08:40Z,4732,Microsoft-Windows-Security-Auditing,RDP-GW-01,temp_admin,45.155.205.91,,A member was added to a security-enabled local group: Administrators.

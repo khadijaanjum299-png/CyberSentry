@@ -1,0 +1,80 @@
+[
+  {
+    "timestamp": "2026-11-27T08:10:05Z",
+    "event_id": 4624,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "CORP-WS-014",
+    "username": "alice.martin",
+    "source_ip": "10.0.12.24",
+    "logon_type": 2,
+    "message": "An account was successfully logged on. Interactive workstation sign-in."
+  },
+  {
+    "timestamp": "2026-11-27T08:12:11Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "logon_type": 10,
+    "message": "An account failed to log on. Unknown user name or bad password (0xC000006D)."
+  },
+  {
+    "timestamp": "2026-11-27T08:12:23Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "logon_type": 10,
+    "message": "An account failed to log on. Unknown user name or bad password (0xC000006D)."
+  },
+  {
+    "timestamp": "2026-11-27T08:12:35Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "logon_type": 10,
+    "message": "An account failed to log on. Unknown user name or bad password (0xC000006D)."
+  },
+  {
+    "timestamp": "2026-11-27T08:12:48Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "logon_type": 10,
+    "message": "An account failed to log on. Unknown user name or bad password (0xC000006D)."
+  },
+  {
+    "timestamp": "2026-11-27T08:13:02Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "logon_type": 10,
+    "message": "An account failed to log on. Unknown user name or bad password (0xC000006D)."
+  },
+  {
+    "timestamp": "2026-11-27T08:13:15Z",
+    "event_id": 4740,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "DC-01.corp.local",
+    "username": "administrator",
+    "source_ip": "185.220.101.42",
+    "message": "A user account was locked out after repeated bad password attempts."
+  },
+  {
+    "timestamp": "2026-11-27T08:15:40Z",
+    "event_id": 1102,
+    "source": "Microsoft-Windows-Eventlog",
+    "host": "FIN-SRV-02",
+    "username": "svc_backup",
+    "source_ip": "10.0.40.19",
+    "message": "The audit log was cleared by subject svc_backup."
+  }
+]

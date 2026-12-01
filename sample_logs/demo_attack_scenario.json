@@ -1,0 +1,80 @@
+[
+  {
+    "timestamp": "2026-11-27T03:41:10Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 3,
+    "message": "An account failed to log on. Network logon failure."
+  },
+  {
+    "timestamp": "2026-11-27T03:41:18Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 3,
+    "message": "An account failed to log on. Network logon failure."
+  },
+  {
+    "timestamp": "2026-11-27T03:41:25Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 3,
+    "message": "An account failed to log on. Network logon failure."
+  },
+  {
+    "timestamp": "2026-11-27T03:41:31Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 3,
+    "message": "An account failed to log on. Network logon failure."
+  },
+  {
+    "timestamp": "2026-11-27T03:41:39Z",
+    "event_id": 4625,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 3,
+    "message": "An account failed to log on. Network logon failure."
+  },
+  {
+    "timestamp": "2026-11-27T03:42:05Z",
+    "event_id": 4771,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "message": "Kerberos pre-authentication failed (KDC_ERR_PREAUTH_FAILED)."
+  },
+  {
+    "timestamp": "2026-11-27T03:42:55Z",
+    "event_id": 4624,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "logon_type": 10,
+    "message": "An account was successfully logged on during off-hours via RemoteInteractive."
+  },
+  {
+    "timestamp": "2026-11-27T03:44:12Z",
+    "event_id": 4672,
+    "source": "Microsoft-Windows-Security-Auditing",
+    "host": "AUTH-DC-02",
+    "username": "finance_lead",
+    "source_ip": "103.145.13.50",
+    "message": "Special privileges assigned to new logon (SeDebugPrivilege, SeBackupPrivilege)."
+  }
+]
